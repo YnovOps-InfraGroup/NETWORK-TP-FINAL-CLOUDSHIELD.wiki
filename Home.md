@@ -6,6 +6,32 @@
 
 ---
 
+## 🟢 Statut du Projet — 01/04/2026
+
+| Composant | Statut | Détail |
+|-----------|--------|--------|
+| **Terraform IaC** | ✅ Validé | 16 fichiers, `terraform validate` OK |
+| **Déploiement Phase Éco** | ✅ Déployé | 79 ressources dans `rg-cloudshield-prod` (francecentral) |
+| **Coût actuel** | 💰 ~2 €/j | Firewall/WAF/Bastion = OFF — activables en 1 ligne |
+| **GitHub Pages** | ✅ Live | https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/ |
+| **Wiki** | ✅ 11 pages | Architecture, ANSSI, Commandes, FinOps |
+| **Livrables** | ✅ 4/4 | L1 Audit • L2 DAT • L3 Terraform • L4 Recette |
+| **Captures ANSSI** | ⏳ En attente | 10 preuves à faire après déploiement complet |
+| **Soutenance** | 📅 14/04/2026 | 10 min présentation + 5 min Q&A |
+
+### Ressources déployées
+
+| VNet | CIDR | VMs |
+|------|------|-----|
+| vnet-hub | 10.0.0.0/16 | — |
+| vnet-spoke-prod | 10.1.0.0/16 | vm-web (10.1.1.4) • vm-app (10.1.2.4) |
+| vnet-spoke-data | 10.2.0.0/16 | vm-db (10.2.1.4) |
+| vnet-onprem-sim | 10.10.0.0/16 | vm-onprem (10.10.1.4) |
+
+> **Private Endpoints :** blob → 10.2.2.4 • sql → 10.2.2.5
+
+---
+
 ## 📦 Livrables du Projet
 
 > Les 4 livrables obligatoires conformes au sujet Cloud Shield.
