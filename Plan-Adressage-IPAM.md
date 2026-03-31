@@ -52,3 +52,28 @@
 | vm-onprem      | DHCP (10.10.1.x) | Privée uniquement     |
 
 > **Zéro IP publique sur les VMs** — conformément à ANSSI R22.
+
+## IPs des Ressources Déployées
+
+### VMs (Ubuntu 22.04 LTS — Standard_B1s)
+
+| VM                 | IP Privée   | Subnet        | ASG     |
+| ------------------ | ----------- | ------------- | ------- |
+| vm-web-cloudshield | 10.1.1.4    | snet-prod-web | asg-web |
+| vm-app-cloudshield | 10.1.2.4    | snet-prod-app | asg-app |
+| vm-db-cloudshield  | 10.2.1.4    | snet-data-db  | asg-db  |
+| vm-onprem-sim      | 10.10.1.4   | snet-onprem-srv | —     |
+
+### Private Endpoints (snet-data-pe — 10.2.2.0/24)
+
+| Ressource PaaS        | PE Name               | IP Privée |
+| ---------------------- | --------------------- | --------- |
+| Storage Account (Blob) | pe-blob-cloudshield   | 10.2.2.4  |
+| Azure SQL Server       | pe-sql-cloudshield    | 10.2.2.5  |
+
+### DNS Privées
+
+| Zone                               | Liens VNet       |
+| ---------------------------------- | ---------------- |
+| `privatelink.blob.core.windows.net`| Hub, Spoke-Data  |
+| `privatelink.database.windows.net` | Hub, Spoke-Data  |
