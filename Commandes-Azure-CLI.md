@@ -10,7 +10,7 @@ az login
 az account show --output table
 
 # Sélectionner la subscription
-az account set --subscription "4b580ad2-a9e9-4c88-9f85-83c2bf43ce21"
+az account set --subscription "$SUBSCRIPTION_ID"
 ```
 
 ## Réseau

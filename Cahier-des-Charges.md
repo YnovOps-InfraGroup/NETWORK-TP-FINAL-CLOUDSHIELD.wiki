@@ -50,7 +50,7 @@ Construire une architecture Cloud Azure complète :
 
 | Contrainte   | Valeur                                 |
 | ------------ | -------------------------------------- |
-| Subscription | `4b580ad2-a9e9-4c88-9f85-83c2bf43ce21` |
+| Subscription | *(voir terraform.tfvars)* |
 | Tenant       | `3c4107f0-14b9-4991-84e8-0f60a9add6d8` |
 | Région       | France Central                         |
 | Budget       | ~200 € (crédits étudiants)             |
