@@ -4,6 +4,9 @@
 
 > 📖 **[Consulter la documentation complète sur GitHub Pages →](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/)**
 
+> 🖼️ **Schéma PNG avec icônes Azure officielles :**
+> [Voir le schéma](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/cloudshield-azure-icons.png)
+
 ---
 
 ## 🟢 Statut du Projet — 01/04/2026
@@ -140,6 +143,12 @@ Détail complet : [[Preuves ANSSI]]
 ---
 
 ## 📚 Documentation Complète
+
+## 🖼️ Schémas visibles (PNG)
+
+- [Schéma Azure officiel (PNG)](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/cloudshield-azure-icons.png)
+- [Schéma InfraMap HCL (PNG)](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/inframap-hcl.png)
+- [Page architecture complète (GitHub Pages)](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/ARCHITECTURE)
 
 ### 🏗️ Architecture & Conception
 

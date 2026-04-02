@@ -1,5 +1,13 @@
 # Architecture Hub & Spoke
 
+## Schémas PNG (rendu garanti)
+
+![Schéma Azure officiel](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/cloudshield-azure-icons.png)
+
+![Schéma InfraMap HCL](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/inframap-hcl.png)
+
+- Diagrammes complets interactifs : [GitHub Pages / ARCHITECTURE](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/ARCHITECTURE)
+
 ## Schéma HLD
 
 ```
