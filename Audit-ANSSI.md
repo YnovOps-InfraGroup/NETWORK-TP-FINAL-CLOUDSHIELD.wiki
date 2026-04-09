@@ -54,4 +54,4 @@
 | **Risque**       | Le ransomware a contacté son serveur C2 pour télécharger le payload |
 | **Remédiation**  | Azure Firewall + UDR forced tunneling, FQDN whitelist uniquement    |
 
-👉 Matrice complète : voir **[Livrable 1](../docs/LIVRABLE-1-MATRICE-AUDIT.md)** dans le repo.
+👉 Matrice complète : voir **[Livrable 1](../docs/Livrables/LIVRABLE-1-MATRICE-AUDIT.md)** dans le repo.

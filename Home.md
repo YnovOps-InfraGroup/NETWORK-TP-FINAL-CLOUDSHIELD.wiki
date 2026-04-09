@@ -42,7 +42,7 @@
 |   #    | Livrable                                      | Description                                                                                                | Accès                                                                                                    |
 | :----: | --------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
 | **L1** | 🔍 **Matrice d'Audit & Écarts**               | Analyse des 5 pratiques dangereuses (A→E) • Règles ANSSI violées • Risques cyber • Remédiation             | [[Audit ANSSI]]                                                                                          |
-| **L2** | 🏗️ **DAT — Dossier d'Architecture Technique** | Schéma HLD Hub & Spoke • Plan IPAM • Matrice de flux • Justifications Azure • Chapitres FinOps & DevSecOps | [📄 DAT complet](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/LIVRABLE-2-DAT)     |
+| **L2** | 🏗️ **DAT — Dossier d'Architecture Technique** | Schéma HLD Hub & Spoke • Plan IPAM • Matrice de flux • Justifications Azure • Chapitres FinOps & DevSecOps | [📄 DAT complet](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/Livrables/LIVRABLE-2-DAT)     |
 | **L3** | 💻 **Code Terraform (IaC)**                   | 16 fichiers `.tf` • Architecture Hub & Spoke • Zero Trust • Firewall • WAF • Bastion • VPN • PaaS sécurisé | [🔗 Code source](https://github.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/tree/main/terraform) |
 | **L4** | ✅ **Cahier de Recette & 10 Preuves ANSSI**   | 10 règles ANSSI réseau/cloud • Configuration Azure correspondante • Méthode de preuve • Commandes de test  | [[Preuves ANSSI]]                                                                                        |
 
@@ -148,7 +148,7 @@ Détail complet : [[Preuves ANSSI]]
 
 - [Schéma Azure officiel (PNG)](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/cloudshield-azure-icons.png)
 - [Schéma InfraMap HCL (PNG)](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/inframap-hcl.png)
-- [Page architecture complète (GitHub Pages)](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/ARCHITECTURE)
+- [Page architecture complète (GitHub Pages)](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/Reference/ARCHITECTURE)
 
 ### 🏗️ Architecture & Conception
 
@@ -183,7 +183,7 @@ Détail complet : [[Preuves ANSSI]]
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | 📖 **GitHub Pages** (doc navigable) | [ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/) |
 | 💻 **Code Terraform**               | [terraform/](https://github.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/tree/main/terraform)                            |
-| 📊 **Rapport Infracost**            | [infracost-report.html](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/infracost-report)                   |
+| 📊 **Rapport Infracost**            | [infracost-report.html](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/infracost/infracost-report.html)                   |
 
 ---
 

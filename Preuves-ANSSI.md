@@ -99,4 +99,4 @@ nslookup stcloudshielddata.blob.core.windows.net
 # Capturer : "FW Denied Flows > 500 in 5 min" → Action Group → email SecOps
 ```
 
-👉 Détail complet : voir **[Livrable 4 — Cahier de Recette](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/LIVRABLE-4-CAHIER-RECETTE)**
+👉 Détail complet : voir **[Livrable 4 — Cahier de Recette](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/Livrables/LIVRABLE-4-CAHIER-RECETTE)**

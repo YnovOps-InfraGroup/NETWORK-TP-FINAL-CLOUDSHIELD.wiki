@@ -6,7 +6,7 @@
 
 ![Schéma InfraMap HCL](https://raw.githubusercontent.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/main/docs/assets/diagrams/inframap-hcl.png)
 
-- Diagrammes complets interactifs : [GitHub Pages / ARCHITECTURE](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/ARCHITECTURE)
+- Diagrammes complets interactifs : [GitHub Pages / ARCHITECTURE](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/Reference/ARCHITECTURE)
 
 ## Schéma HLD
 

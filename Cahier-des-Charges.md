@@ -65,4 +65,4 @@ Construire une architecture Cloud Azure complète :
 | L3  | Terraform       | 16 fichiers .tf déployables      |
 | L4  | Cahier Recette  | 10 preuves ANSSI techniques      |
 
-👉 Voir le [[Cahier des Charges complet|docs/CAHIER-DES-CHARGES.md]] dans le repo.
+👉 Voir le [[Cahier des Charges complet|docs/Reference/CAHIER-DES-CHARGES.md]] dans le repo.
