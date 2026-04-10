@@ -9,29 +9,26 @@
 
 ---
 
-## 🟢 Statut du Projet — 01/04/2026
+## 🟢 Statut du Projet — 10/04/2026
 
 | Composant                 | Statut        | Détail                                                             |
 | ------------------------- | ------------- | ------------------------------------------------------------------ |
-| **Terraform IaC**         | ✅ Validé     | 16 fichiers, `terraform validate` OK                               |
-| **Déploiement Phase Éco** | ✅ Déployé    | 79 ressources dans `rg-cloudshield-prod` (francecentral)           |
-| **Coût actuel**           | 💰 ~2 €/j     | Firewall/WAF/Bastion = OFF — activables en 1 ligne                 |
+| **Terraform IaC**         | ✅ Validé     | 16 fichiers, `terraform validate` OK, pre-commit hooks ✅           |
+| **Infrastructure**        | ✅ Détruite   | Déployée 01/04, détruite 09/04 (budget FinOps)                     |
+| **Fixes Sécurité**        | ✅ Appliquées | Bastion SSH (nsg_app + nsg_db), Ed25519 SSH, NSG port 22 OK        |
+| **Documentation**         | ✅ Alignée    | SKU Standard_B1s, RG = 1 (PoC), tous livrables validés             |
 | **GitHub Pages**          | ✅ Live       | https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/ |
 | **Wiki**                  | ✅ 11 pages   | Architecture, ANSSI, Commandes, FinOps                             |
-| **Livrables**             | ✅ 4/4        | L1 Audit • L2 DAT • L3 Terraform • L4 Recette                      |
-| **Captures ANSSI**        | ⏳ En attente | 10 preuves à faire après déploiement complet                       |
-| **Soutenance**            | 📅 14/04/2026 | 10 min présentation + 5 min Q&A                                    |
+| **Livrables**             | ✅ 4/4        | L1 Audit • L2 DAT • L3 Terraform • L4 Recette (33 preuves)         |
+| **Soutenance**            | 📅 14/04/2026 | Prêt : infra détruite, docs statiques, PowerPoint 13 slides        |
 
-### Ressources déployées
+### 📜 Historique du Statut
 
-| VNet            | CIDR         | VMs                                   |
-| --------------- | ------------ | ------------------------------------- |
-| vnet-hub        | 10.0.0.0/16  | —                                     |
-| vnet-spoke-prod | 10.1.0.0/16  | vm-web (10.1.1.4) • vm-app (10.1.2.4) |
-| vnet-spoke-data | 10.2.0.0/16  | vm-db (10.2.1.4)                      |
-| vnet-onprem-sim | 10.10.0.0/16 | vm-onprem (10.10.1.4)                 |
-
-> **Private Endpoints :** blob → 10.2.2.4 • sql → 10.2.2.5
+| Date | État | Événement |
+|------|------|-----------|
+| **01/04/2026** | ✅ Déployé | Infrastructure complète — 79 ressources, Phase Éco validée |
+| **09/04/2026** | ✅ Détruit | Audit pré-destruction complet, infrastructure détruite (FinOps) |
+| **10/04/2026** | ✅ Optimisé | Bastion SSH fixes, documentation SKU/RG alignée, prêt soutenance |
 
 ---
 
