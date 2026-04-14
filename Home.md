@@ -11,23 +11,23 @@
 
 ## 🟢 Statut du Projet — 10/04/2026
 
-| Composant                 | Statut        | Détail                                                             |
-| ------------------------- | ------------- | ------------------------------------------------------------------ |
-| **Terraform IaC**         | ✅ Validé     | 16 fichiers, `terraform validate` OK, pre-commit hooks ✅           |
-| **Infrastructure**        | ✅ Détruite   | Déployée 01/04, détruite 09/04 (budget FinOps)                     |
-| **Fixes Sécurité**        | ✅ Appliquées | Bastion SSH (nsg_app + nsg_db), Ed25519 SSH, NSG port 22 OK        |
-| **Documentation**         | ✅ Alignée    | SKU Standard_B1s, RG = 1 (PoC), tous livrables validés             |
-| **GitHub Pages**          | ✅ Live       | https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/ |
-| **Wiki**                  | ✅ 11 pages   | Architecture, ANSSI, Commandes, FinOps                             |
-| **Livrables**             | ✅ 4/4        | L1 Audit • L2 DAT • L3 Terraform • L4 Recette (33 preuves)         |
-| **Soutenance**            | 📅 14/04/2026 | Prêt : infra détruite, docs statiques, PowerPoint 13 slides        |
+| Composant          | Statut        | Détail                                                             |
+| ------------------ | ------------- | ------------------------------------------------------------------ |
+| **Terraform IaC**  | ✅ Validé     | 16 fichiers, `terraform validate` OK, pre-commit hooks ✅          |
+| **Infrastructure** | ✅ Détruite   | Déployée 01/04, détruite 09/04 (budget FinOps)                     |
+| **Fixes Sécurité** | ✅ Appliquées | Bastion SSH (nsg_app + nsg_db), Ed25519 SSH, NSG port 22 OK        |
+| **Documentation**  | ✅ Alignée    | SKU Standard_B1s, RG = 1 (PoC), tous livrables validés             |
+| **GitHub Pages**   | ✅ Live       | https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/ |
+| **Wiki**           | ✅ 11 pages   | Architecture, ANSSI, Commandes, FinOps                             |
+| **Livrables**      | ✅ 4/4        | L1 Audit • L2 DAT • L3 Terraform • L4 Recette (33 preuves)         |
+| **Soutenance**     | 📅 14/04/2026 | Prêt : infra détruite, docs statiques, PowerPoint 13 slides        |
 
 ### 📜 Historique du Statut
 
-| Date | État | Événement |
-|------|------|-----------|
-| **01/04/2026** | ✅ Déployé | Infrastructure complète — 79 ressources, Phase Éco validée |
-| **09/04/2026** | ✅ Détruit | Audit pré-destruction complet, infrastructure détruite (FinOps) |
+| Date           | État        | Événement                                                        |
+| -------------- | ----------- | ---------------------------------------------------------------- |
+| **01/04/2026** | ✅ Déployé  | Infrastructure complète — 79 ressources, Phase Éco validée       |
+| **09/04/2026** | ✅ Détruit  | Audit pré-destruction complet, infrastructure détruite (FinOps)  |
 | **10/04/2026** | ✅ Optimisé | Bastion SSH fixes, documentation SKU/RG alignée, prêt soutenance |
 
 ---
@@ -36,25 +36,25 @@
 
 > Les 4 livrables obligatoires conformes au sujet Cloud Shield.
 
-|   #    | Livrable                                      | Description                                                                                                | Accès                                                                                                    |
-| :----: | --------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| **L1** | 🔍 **Matrice d'Audit & Écarts**               | Analyse des 5 pratiques dangereuses (A→E) • Règles ANSSI violées • Risques cyber • Remédiation             | [[Audit ANSSI]]                                                                                          |
-| **L2** | 🏗️ **DAT — Dossier d'Architecture Technique** | Schéma HLD Hub & Spoke • Plan IPAM • Matrice de flux • Justifications Azure • Chapitres FinOps & DevSecOps | [📄 DAT complet](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/Livrables/LIVRABLE-2-DAT)     |
-| **L3** | 💻 **Code Terraform (IaC)**                   | 16 fichiers `.tf` • Architecture Hub & Spoke • Zero Trust • Firewall • WAF • Bastion • VPN • PaaS sécurisé | [🔗 Code source](https://github.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/tree/main/terraform) |
-| **L4** | ✅ **Cahier de Recette & 10 Preuves ANSSI**   | 10 règles ANSSI réseau/cloud • Configuration Azure correspondante • Méthode de preuve • Commandes de test  | [[Preuves ANSSI]]                                                                                        |
+|   #    | Livrable                                      | Description                                                                                                | Accès                                                                                                          |
+| :----: | --------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **L1** | 🔍 **Matrice d'Audit & Écarts**               | Analyse des 5 pratiques dangereuses (A→E) • Règles ANSSI violées • Risques cyber • Remédiation             | [[Audit ANSSI]]                                                                                                |
+| **L2** | 🏗️ **DAT — Dossier d'Architecture Technique** | Schéma HLD Hub & Spoke • Plan IPAM • Matrice de flux • Justifications Azure • Chapitres FinOps & DevSecOps | [📄 DAT complet](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/#/Livrables/LIVRABLE-2-DAT) |
+| **L3** | 💻 **Code Terraform (IaC)**                   | 16 fichiers `.tf` • Architecture Hub & Spoke • Zero Trust • Firewall • WAF • Bastion • VPN • PaaS sécurisé | [🔗 Code source](https://github.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/tree/main/terraform)       |
+| **L4** | ✅ **Cahier de Recette & 10 Preuves ANSSI**   | 10 règles ANSSI réseau/cloud • Configuration Azure correspondante • Méthode de preuve • Commandes de test  | [[Preuves ANSSI]]                                                                                              |
 
 ### 📋 Détail des Livrables
 
 <details>
 <summary><b>L1 — Matrice d'Audit (5 pratiques analysées)</b></summary>
 
-| Pratique | Intitulé                                     | Règles ANSSI  | Niveau de Risque |
-| :------: | -------------------------------------------- | :-----------: | :--------------: |
-|  **A**   | Accès admin via IP publique sans MFA         |  R1, R2, R9   |   🔴 Critique    |
-|  **B**   | Base de données exposée sur Internet         | R14, R22, R30 |   🔴 Critique    |
-|  **C**   | Trafic inter-tiers non filtré (flat network) | R11, R12, R25 |     🟠 Élevé     |
-|  **D**   | Logs et monitoring absents                   | R33, R34, R37 |     🟠 Élevé     |
-|  **E**   | Secrets en clair dans le code                | R15, R20, R31 |   🔴 Critique    |
+| Pratique | Intitulé                                  | Règles ANSSI  | Niveau de Risque |
+| :------: | ----------------------------------------- | :-----------: | :--------------: |
+|  **A**   | Réseau plat unique (10.0.0.0/8)           | R19, R22, R9  |   🔴 Critique    |
+|  **B**   | IP publiques + SSH root + MDP trivial     | R8, R13, R22  |   🔴 Critique    |
+|  **C**   | Tunnel GRE en clair sur Internet          | R25, R19, R21 |   🔴 Critique    |
+|  **D**   | Logs en RAM, aucune journalisation        | R36, R38, R40 |   🔴 Critique    |
+|  **E**   | Accès Internet total depuis la production | R22, R23, R27 |   🔴 Critique    |
 
 Détail complet : [[Audit ANSSI]]
 
@@ -120,18 +120,18 @@ Détail complet : [[Architecture]] • [[Plan Adressage IPAM]] • [[Matrice de 
 <details>
 <summary><b>L4 — 10 Preuves ANSSI</b></summary>
 
-|  #  | Règle ANSSI                     | Test de Preuve                        |
-| :-: | ------------------------------- | ------------------------------------- |
-|  1  | R1 — Filtrage flux entrants     | WAF bloque injection SQL              |
-|  2  | R11 — Cloisonnement réseau      | Ping Web→DB = timeout                 |
-|  3  | R12 — Contrôle flux inter-zones | NSG deny-all par défaut               |
-|  4  | R14 — Chiffrement transit       | TLS 1.2 forcé partout                 |
-|  5  | R15 — Gestion secrets           | Key Vault + Private Endpoint          |
-|  6  | R22 — Protection BDD            | SQL sans IP publique                  |
-|  7  | R25 — Least privilege           | RBAC + ASG par tier                   |
-|  8  | R30 — Accès admin sécurisé      | Bastion uniquement (0 port 22 ouvert) |
-|  9  | R33 — Journalisation            | Log Analytics centralisé              |
-| 10  | R37 — Supervision alertes       | Métriques Firewall + NSG flow logs    |
+|  #  | Règle ANSSI                       | Test de Preuve                      |
+| :-: | --------------------------------- | ----------------------------------- |
+|  1  | R19 — Segmentation réseau         | 4 VNets isolés (Hub & Spoke)        |
+|  2  | R22 — Passerelle sécurisée        | UDR + curl google.com → timeout     |
+|  3  | R13 — Authentification forte      | Clés SSH Ed25519, zéro IP publique  |
+|  4  | R25 — Chiffrement inter-sites     | VPN IPsec IKEv2 + BGP Connected     |
+|  5  | R36 — Journalisation centralisée  | Log Analytics + Syslog + Flow Logs  |
+|  6  | R19 — Micro-segmentation ZT       | Ping Web→DB = timeout               |
+|  7  | R27 — Interdiction accès Internet | Azure Firewall FQDN deny-by-default |
+|  8  | R28 — Admin sécurisée (Bastion)   | SSH tunnel, 0 port 22 ouvert        |
+|  9  | R9 — Ressources sensibles (PE)    | Private Endpoints + DNS privées     |
+| 10  | R40 — Gestion incidents           | Alert Rules + Action Group SecOps   |
 
 Détail complet : [[Preuves ANSSI]]
 
@@ -180,7 +180,7 @@ Détail complet : [[Preuves ANSSI]]
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | 📖 **GitHub Pages** (doc navigable) | [ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/) |
 | 💻 **Code Terraform**               | [terraform/](https://github.com/YnovOps-InfraGroup/NETWORK-TP-FINAL-CLOUDSHIELD/tree/main/terraform)                            |
-| 📊 **Rapport Infracost**            | [infracost-report.html](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/infracost/infracost-report.html)                   |
+| 📊 **Rapport Infracost**            | [infracost-report.html](https://ynovops-infragroup.github.io/NETWORK-TP-FINAL-CLOUDSHIELD/infracost/infracost-report.html)      |
 
 ---
 
