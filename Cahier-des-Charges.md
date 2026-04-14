@@ -25,9 +25,9 @@ Construire une architecture Cloud Azure complète :
 | OS-1 | Segmentation réseau stricte (4 VNets)     | ANSSI R19           |
 | OS-2 | Zero Trust — deny-all par défaut          | ANSSI R19, R22      |
 | OS-3 | Inspection centralisée (Azure Firewall)   | ANSSI R23           |
-| OS-4 | Chiffrement inter-sites (IPsec IKEv2/BGP) | ANSSI R25, R29      |
-| OS-5 | Admin sécurisée (Azure Bastion, clés SSH) | ANSSI R14, R22, R28 |
-| OS-6 | PaaS sanctuarisé (Private Endpoints)      | ANSSI R15, R22      |
+| OS-4 | Chiffrement inter-sites (IPsec IKEv2/BGP) | ANSSI R25, R21      |
+| OS-5 | Admin sécurisée (Azure Bastion, clés SSH) | ANSSI R13, R22, R28 |
+| OS-6 | PaaS sanctuarisé (Private Endpoints)      | ANSSI R9, R23       |
 | OS-7 | Journalisation centralisée (SIEM)         | ANSSI R36, R37, R40 |
 | OS-8 | Protection web (WAF OWASP 3.2)            | OWASP Top 10        |
 
@@ -50,7 +50,7 @@ Construire une architecture Cloud Azure complète :
 
 | Contrainte   | Valeur                                 |
 | ------------ | -------------------------------------- |
-| Subscription | *(voir terraform.tfvars)* |
+| Subscription | _(voir terraform.tfvars)_              |
 | Tenant       | `3c4107f0-14b9-4991-84e8-0f60a9add6d8` |
 | Région       | France Central                         |
 | Budget       | ~200 € (crédits étudiants)             |
