@@ -5,15 +5,15 @@
 | #   | Règle ANSSI                 | Test                                | Résultat attendu        |
 | --- | --------------------------- | ----------------------------------- | ----------------------- |
 | 1   | R19 — Segmentation          | Portail : 4 VNets distincts         | 4 address spaces isolés |
-| 2   | R22 — Pas d'Internet direct | `curl google.com` depuis vm-web     | ❌ Timeout              |
-| 3   | R14 — Auth forte            | NIC vm-db → "Public IP: None"       | Zéro IP publique        |
+| 2   | R22 — Passerelle sécurisée  | `curl google.com` depuis vm-web     | ❌ Timeout              |
+| 3   | R13 — Auth forte            | NIC vm-db → "Public IP: None"       | Zéro IP publique        |
 | 4   | R25 — Chiffrement VPN       | Connection Status = Connected       | IPsec IKEv2 + BGP       |
 | 5   | R36 — Journalisation        | KQL : `Syslog \| summarize count()` | Données présentes       |
 | 6   | R19/ZT — Micro-segmentation | vm-web ping vm-db                   | ❌ Timeout              |
-| 7   | R23 — Filtrage sortant      | `curl google.com` depuis vm-app     | ❌ Bloqué par FW        |
+| 7   | R27 — Interdiction Internet | `curl google.com` depuis vm-app     | ❌ Bloqué par FW        |
 | 8   | R28 — Admin sécurisée       | Session Bastion active              | SSH tunnel fonctionnel  |
-| 9   | R15 — PaaS privé            | `nslookup` PE Storage               | IP privée 10.2.2.x      |
-| 10  | R37 — Politique logs        | Alert Rule : >500 denied/5min       | Action Group configuré  |
+| 9   | R9 — Ressources sensibles   | `nslookup` PE Storage               | IP privée 10.2.2.x      |
+| 10  | R40 — Gestion incidents     | Alert Rule : >500 denied/5min       | Action Group configuré  |
 
 ## Détail des tests
 
@@ -33,7 +33,7 @@ curl -s --connect-timeout 5 http://google.com
 # Résultat : timeout (forcé via Firewall par UDR)
 ```
 
-### Test 3 — Authentification forte (R14)
+### Test 3 — Authentification forte (R13)
 
 ```bash
 # Portail : VM → Networking → "Public IP: None"
@@ -66,7 +66,7 @@ nc -zv 10.2.1.4 5432 -w 3
 # Résultat : Connection timed out (mouvement latéral bloqué)
 ```
 
-### Test 7 — Filtrage sortant (R23)
+### Test 7 — Filtrage sortant (R27)
 
 ```bash
 # Via Bastion sur vm-app :
@@ -84,7 +84,7 @@ az network bastion ssh --name bastion-cloudshield \
   --auth-type ssh-key --username azureuser
 ```
 
-### Test 9 — PaaS privé (R15)
+### Test 9 — Ressources sensibles PaaS (R9)
 
 ```bash
 # Via Bastion sur vm-db :
@@ -92,7 +92,7 @@ nslookup stcloudshielddata.blob.core.windows.net
 # Résultat : 10.2.2.x (IP privée du Private Endpoint)
 ```
 
-### Test 10 — Politique de journalisation (R37)
+### Test 10 — Gestion des incidents et alerting (R40)
 
 ```bash
 # Portail Azure → Monitor → Alerts → Alert Rules
