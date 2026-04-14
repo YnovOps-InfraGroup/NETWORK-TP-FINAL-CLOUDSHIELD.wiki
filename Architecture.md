@@ -60,10 +60,10 @@
 
 | Composant         | SKU       | Exigence        | Justification                     |
 | ----------------- | --------- | --------------- | --------------------------------- |
-| Azure Firewall    | Standard  | R23 egress      | Inspection L7, FQDN, Threat Intel |
-| Azure Bastion     | Basic     | R14, R28 admin  | SSH tunnel sans IP publique       |
+| Azure Firewall    | Standard  | R22, R27 egress | Inspection L7, FQDN, Threat Intel |
+| Azure Bastion     | Basic     | R13, R28 admin  | SSH tunnel sans IP publique       |
 | VPN Gateway ×2    | VpnGw1    | R25 hybridation | IPsec IKEv2 + BGP                 |
 | App Gateway       | WAF_v2    | OWASP ingress   | WAF 3.2 Prevention                |
 | NSG + ASG         | —         | R19 Zero Trust  | Micro-segmentation dynamique      |
-| Private Endpoints | —         | R15, R22 PaaS   | Zéro endpoint public              |
-| Log Analytics     | PerGB2018 | R36, R37 SIEM   | Centralisation des logs           |
+| Private Endpoints | —         | R9, R23 PaaS    | Zéro endpoint public              |
+| Log Analytics     | PerGB2018 | R36, R40 SIEM   | Centralisation des logs           |
